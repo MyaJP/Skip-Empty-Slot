@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "jp.mya.skipemptyslot.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MouseHandlerMixin", "ControlsScreenMixin", "MinecraftMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "skip_empty_slot",
+  "version": "${version}",
+  "name": "Skip Empty Slot",
+  "description": "Skips empty hotbar slots when scrolling with the mouse wheel. Loop and duplicate settings are in Controls. Client-side only.",
+  "authors": ["Mya"],
+  "contact": { "homepage": "https://www.curseforge.com/members/mya_jp" },
+  "license": "MIT",
+  "icon": "skip_empty_slot.png",
+  "environment": "client",
+  "mixins": [{ "config": "skip_empty_slot.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=${loader_min}",
+    "minecraft": "${mc}",
+    "java": ">=${java}"
+  }
+}

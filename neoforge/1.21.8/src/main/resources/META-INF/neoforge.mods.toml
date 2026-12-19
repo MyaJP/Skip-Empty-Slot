@@ -1,0 +1,11 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "skip_empty_slot"
+version = "${version}"
+displayName = "Skip Empty Slot"
+authors = "Mya"
+logoFile = "skip_empty_slot.png"
+description = 
